@@ -1,8 +1,8 @@
 {
   "schema_version": "daily_v0.9",
-  "run_id": "1c9ce770",
+  "run_id": "50aadef5",
   "report_date": "2026-12-22",
-  "generated_at_utc": "2026-12-22T06:44:26.444080+00:00",
+  "generated_at_utc": "2026-12-22T07:38:41.000638+00:00",
   "metrics": [
     {
       "metric": "us_10y_real_yield",
@@ -11,7 +11,7 @@
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DFII10",
       "observation_date": "2026-12-18",
-      "fetched_at_utc": "2026-12-22T06:44:01.249309+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:15.468894+00:00",
       "status": "stale",
       "notes": "Observation age 4d exceeds expected lag 2d"
     },
@@ -22,7 +22,7 @@
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-18",
-      "fetched_at_utc": "2026-12-22T06:44:01.447196+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:15.716836+00:00",
       "status": "stale",
       "notes": "Observation age 4d exceeds expected lag 1d"
     },
@@ -33,73 +33,73 @@
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/T10YIE",
       "observation_date": "2026-12-21",
-      "fetched_at_utc": "2026-12-22T06:44:01.672377+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:15.941206+00:00",
       "status": "ok",
       "notes": ""
     },
     {
       "metric": "gold_xauusd",
-      "value": 3599.73,
+      "value": 3601.17,
       "unit": "USD/oz",
       "source": "goldprice.dev",
       "source_url": "https://api.goldprice.dev/v1/prices?symbol=XAU-USD-SPOT",
       "observation_date": "2026-12-22",
-      "fetched_at_utc": "2026-12-22T06:44:01.672398+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:15.941231+00:00",
       "status": "ok",
-      "notes": "contract_type=spot; computed_at=2026-12-22T06:28:00.608186+00:00"
+      "notes": "contract_type=spot; computed_at=2026-12-22T07:23:00.639799+00:00"
     },
     {
       "metric": "etf_159934_close",
-      "value": 7.72,
+      "value": 7.711,
       "unit": "CNY",
       "source": "Yahoo Finance",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/159934.SZ?interval=1d&range=5d",
       "observation_date": "2026-12-22",
-      "fetched_at_utc": "2026-12-22T06:44:01.875691+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:16.169853+00:00",
       "status": "ok",
       "notes": "exchange last/close; not fund NAV"
     },
     {
       "metric": "etf_159934_change_pct",
-      "value": -1.392,
+      "value": -1.507,
       "unit": "percent",
       "source": "Yahoo Finance",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/159934.SZ?interval=1d&range=5d",
       "observation_date": "2026-12-22",
-      "fetched_at_utc": "2026-12-22T06:44:01.875691+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:16.169853+00:00",
       "status": "ok",
       "notes": "regularMarketChangePercent"
     },
     {
       "metric": "usd_cny",
-      "value": 6.7076,
+      "value": 6.7088,
       "unit": "CNY per USD",
       "source": "Yahoo Finance",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CNY=X?interval=1d&range=5d",
       "observation_date": "2026-12-22",
-      "fetched_at_utc": "2026-12-22T06:44:01.941717+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:16.425716+00:00",
       "status": "ok",
       "notes": "CNY=X last; offshore-ish FX quote via Yahoo"
     },
     {
       "metric": "dxy",
-      "value": 106.286,
+      "value": 106.285,
       "unit": "index",
       "source": "Yahoo Finance DX-Y.NYB",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&range=5d",
       "observation_date": "2026-12-22",
-      "fetched_at_utc": "2026-12-22T06:44:02.009030+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:16.605927+00:00",
       "status": "ok",
       "notes": "ICE US Dollar Index futures quote via Yahoo"
     },
     {
       "metric": "dxy_change_pct",
-      "value": 0.2225365393682265,
+      "value": 0.22159358793022105,
       "unit": "percent",
       "source": "Yahoo Finance DX-Y.NYB",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&range=5d",
       "observation_date": "2026-12-22",
-      "fetched_at_utc": "2026-12-22T06:44:02.009030+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:16.605927+00:00",
       "status": "ok",
       "notes": "vs chartPreviousClose=106.05"
     },
@@ -110,7 +110,7 @@
       "source": "CFTC via futuresbench",
       "source_url": "https://futuresbench.com/data/cot/gold.csv",
       "observation_date": "2026-12-16",
-      "fetched_at_utc": "2026-12-22T06:44:02.073438+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:16.780099+00:00",
       "status": "ok",
       "notes": "positions as-of 2026-12-16; weekly COT; not same-day"
     },
@@ -121,7 +121,7 @@
       "source": "CFTC via futuresbench",
       "source_url": "https://futuresbench.com/data/cot/gold.csv",
       "observation_date": "2026-12-16",
-      "fetched_at_utc": "2026-12-22T06:44:02.073438+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:16.780099+00:00",
       "status": "ok",
       "notes": "positions as-of 2026-12-16; weekly COT; not same-day"
     },
@@ -132,7 +132,7 @@
       "source": "CFTC via futuresbench",
       "source_url": "https://futuresbench.com/data/cot/gold.csv",
       "observation_date": "2026-12-16",
-      "fetched_at_utc": "2026-12-22T06:44:02.073438+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:16.780099+00:00",
       "status": "ok",
       "notes": "positions as-of 2026-12-16; weekly COT; not same-day"
     },
@@ -143,7 +143,7 @@
       "source": "WGC",
       "source_url": "https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows",
       "observation_date": null,
-      "fetched_at_utc": "2026-12-22T06:44:02.353945+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:17.085977+00:00",
       "status": "missing",
       "notes": "暂无最新 WGC 自动数据；WGC 非每日硬依赖。勿将上月流量解释为今日流入。门户: https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows"
     },
@@ -154,7 +154,7 @@
       "source": "WGC",
       "source_url": "https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows",
       "observation_date": null,
-      "fetched_at_utc": "2026-12-22T06:44:02.353945+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:17.085977+00:00",
       "status": "missing",
       "notes": "暂无最新 WGC 自动数据；WGC 非每日硬依赖。勿将上月流量解释为今日流入。门户: https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows"
     },
@@ -165,7 +165,7 @@
       "source": "FiscalData",
       "source_url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
       "observation_date": "2026-12-18",
-      "fetched_at_utc": "2026-12-22T06:44:02.353968+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:17.086014+00:00",
       "status": "ok",
       "notes": "debt_held_public=33077443155335.10; intragov=7781251211489.24"
     },
@@ -176,7 +176,7 @@
       "source": "FiscalData",
       "source_url": "https://fiscaldata.treasury.gov/datasets/interest-expense-debt-outstanding/",
       "observation_date": "2026-11-30",
-      "fetched_at_utc": "2026-12-22T06:44:02.558572+00:00",
+      "fetched_at_utc": "2026-12-22T07:38:17.391371+00:00",
       "status": "ok",
       "notes": "sum of fytd_expense_amt for latest record_date lines; monthly lag"
     }
@@ -236,7 +236,7 @@
       "kind": "yield"
     },
     "usd_cny": {
-      "history_points": 31,
+      "history_points": 30,
       "latest_observation_date": "2026-12-22",
       "prior_observation_date": "2026-12-21",
       "chg_1d_pct": 0.03131757512490396,
@@ -295,7 +295,7 @@
       {
         "feed": "GN-NFP",
         "search_topic": "us_nfp_employment",
-        "fetched": 10,
+        "fetched": 12,
         "possible_truncation": false,
         "error": null
       },
@@ -309,7 +309,7 @@
       {
         "feed": "GN-PCE-FOMC",
         "search_topic": "us_pce_fomc",
-        "fetched": 47,
+        "fetched": 44,
         "possible_truncation": false,
         "error": null
       },
@@ -321,15 +321,15 @@
         "error": null
       }
     ],
-    "raw_count": 324,
+    "raw_count": 323,
     "after_deterministic_dedupe": 314,
-    "duplicates_dropped": 10,
+    "duplicates_dropped": 9,
     "possible_truncation_any": true,
-    "fetched_at_utc": "2026-12-22T06:44:24.001798+00:00"
+    "fetched_at_utc": "2026-12-22T07:38:38.845857+00:00"
   },
   "calendar_stats": {
     "new_fetched": 26,
-    "merged_total": 228,
+    "merged_total": 230,
     "upcoming_7d_count": 1,
     "recent_14d_count": 3,
     "errors": [
