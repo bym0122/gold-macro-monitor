@@ -1,0 +1,352 @@
+{
+  "schema_version": "daily_v0.9",
+  "run_id": "021c4e1f",
+  "report_date": "2026-12-23",
+  "generated_at_utc": "2026-12-23T06:00:06.813407+00:00",
+  "metrics": [
+    {
+      "metric": "us_10y_real_yield",
+      "value": 2.87,
+      "unit": "percent",
+      "source": "FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DFII10",
+      "observation_date": "2026-12-21",
+      "fetched_at_utc": "2026-12-23T05:59:42.663478+00:00",
+      "status": "ok",
+      "notes": ""
+    },
+    {
+      "metric": "us_10y_nominal_yield",
+      "value": 5.02,
+      "unit": "percent",
+      "source": "FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-21",
+      "fetched_at_utc": "2026-12-23T05:59:42.849254+00:00",
+      "status": "ok",
+      "notes": ""
+    },
+    {
+      "metric": "us_10y_breakeven_inflation",
+      "value": 2.16,
+      "unit": "percent",
+      "source": "FRED",
+      "source_url": "https://fred.stlouisfed.org/series/T10YIE",
+      "observation_date": "2026-12-22",
+      "fetched_at_utc": "2026-12-23T05:59:43.048316+00:00",
+      "status": "ok",
+      "notes": ""
+    },
+    {
+      "metric": "gold_xauusd",
+      "value": 3593.03,
+      "unit": "USD/oz",
+      "source": "goldprice.dev",
+      "source_url": "https://api.goldprice.dev/v1/prices?symbol=XAU-USD-SPOT",
+      "observation_date": "2026-12-23",
+      "fetched_at_utc": "2026-12-23T05:59:43.048344+00:00",
+      "status": "ok",
+      "notes": "contract_type=spot; computed_at=2026-12-23T05:44:00.625953+00:00"
+    },
+    {
+      "metric": "etf_159934_close",
+      "value": 7.703,
+      "unit": "CNY",
+      "source": "Yahoo Finance",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/159934.SZ?interval=1d&range=5d",
+      "observation_date": "2026-12-23",
+      "fetched_at_utc": "2026-12-23T05:59:43.122650+00:00",
+      "status": "ok",
+      "notes": "exchange last/close; not fund NAV"
+    },
+    {
+      "metric": "etf_159934_change_pct",
+      "value": -0.104,
+      "unit": "percent",
+      "source": "Yahoo Finance",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/159934.SZ?interval=1d&range=5d",
+      "observation_date": "2026-12-23",
+      "fetched_at_utc": "2026-12-23T05:59:43.122650+00:00",
+      "status": "ok",
+      "notes": "regularMarketChangePercent"
+    },
+    {
+      "metric": "usd_cny",
+      "value": 6.7081,
+      "unit": "CNY per USD",
+      "source": "Yahoo Finance",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CNY=X?interval=1d&range=5d",
+      "observation_date": "2026-12-23",
+      "fetched_at_utc": "2026-12-23T05:59:43.184752+00:00",
+      "status": "ok",
+      "notes": "CNY=X last; offshore-ish FX quote via Yahoo"
+    },
+    {
+      "metric": "dxy",
+      "value": 106.318,
+      "unit": "index",
+      "source": "Yahoo Finance DX-Y.NYB",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&range=5d",
+      "observation_date": "2026-12-23",
+      "fetched_at_utc": "2026-12-23T05:59:43.282351+00:00",
+      "status": "ok",
+      "notes": "ICE US Dollar Index futures quote via Yahoo"
+    },
+    {
+      "metric": "dxy_change_pct",
+      "value": 0.026343023802795736,
+      "unit": "percent",
+      "source": "Yahoo Finance DX-Y.NYB",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&range=5d",
+      "observation_date": "2026-12-23",
+      "fetched_at_utc": "2026-12-23T05:59:43.282351+00:00",
+      "status": "ok",
+      "notes": "vs chartPreviousClose=106.29"
+    },
+    {
+      "metric": "cot_gold_open_interest",
+      "value": 365321.0,
+      "unit": "contracts",
+      "source": "CFTC via futuresbench",
+      "source_url": "https://futuresbench.com/data/cot/gold.csv",
+      "observation_date": "2026-12-16",
+      "fetched_at_utc": "2026-12-23T05:59:43.351566+00:00",
+      "status": "ok",
+      "notes": "positions as-of 2026-12-16; weekly COT; not same-day"
+    },
+    {
+      "metric": "cot_gold_net_noncommercial",
+      "value": 168557.0,
+      "unit": "contracts",
+      "source": "CFTC via futuresbench",
+      "source_url": "https://futuresbench.com/data/cot/gold.csv",
+      "observation_date": "2026-12-16",
+      "fetched_at_utc": "2026-12-23T05:59:43.351566+00:00",
+      "status": "ok",
+      "notes": "positions as-of 2026-12-16; weekly COT; not same-day"
+    },
+    {
+      "metric": "cot_gold_net_commercial",
+      "value": -190375.0,
+      "unit": "contracts",
+      "source": "CFTC via futuresbench",
+      "source_url": "https://futuresbench.com/data/cot/gold.csv",
+      "observation_date": "2026-12-16",
+      "fetched_at_utc": "2026-12-23T05:59:43.351566+00:00",
+      "status": "ok",
+      "notes": "positions as-of 2026-12-16; weekly COT; not same-day"
+    },
+    {
+      "metric": "wgc_global_etf_holdings_t",
+      "value": null,
+      "unit": "tonnes",
+      "source": "WGC",
+      "source_url": "https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows",
+      "observation_date": null,
+      "fetched_at_utc": "2026-12-23T05:59:43.493194+00:00",
+      "status": "missing",
+      "notes": "暂无最新 WGC 自动数据；WGC 非每日硬依赖。勿将上月流量解释为今日流入。门户: https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows"
+    },
+    {
+      "metric": "wgc_global_etf_flow_usd_mn",
+      "value": null,
+      "unit": "USD million",
+      "source": "WGC",
+      "source_url": "https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows",
+      "observation_date": null,
+      "fetched_at_utc": "2026-12-23T05:59:43.493194+00:00",
+      "status": "missing",
+      "notes": "暂无最新 WGC 自动数据；WGC 非每日硬依赖。勿将上月流量解释为今日流入。门户: https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows"
+    },
+    {
+      "metric": "us_total_public_debt",
+      "value": 40866811799353.39,
+      "unit": "USD",
+      "source": "FiscalData",
+      "source_url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
+      "observation_date": "2026-12-21",
+      "fetched_at_utc": "2026-12-23T05:59:43.493223+00:00",
+      "status": "ok",
+      "notes": "debt_held_public=33078249092256.75; intragov=7788562707096.64"
+    },
+    {
+      "metric": "us_interest_expense_fytd",
+      "value": 245204998430.90005,
+      "unit": "USD",
+      "source": "FiscalData",
+      "source_url": "https://fiscaldata.treasury.gov/datasets/interest-expense-debt-outstanding/",
+      "observation_date": "2026-11-30",
+      "fetched_at_utc": "2026-12-23T05:59:43.729877+00:00",
+      "status": "ok",
+      "notes": "sum of fytd_expense_amt for latest record_date lines; monthly lag"
+    }
+  ],
+  "status_summary": {
+    "ok": 14,
+    "missing": 2
+  },
+  "indicators": {
+    "gold_xauusd": {
+      "history_points": 23,
+      "latest_observation_date": "2026-12-23",
+      "prior_observation_date": "2026-12-22",
+      "chg_1d_pct": -0.2260376488752231,
+      "chg_5d_pct": -1.7175353272316458,
+      "chg_1_obs_pp": null,
+      "chg_1_obs_bps": null,
+      "chg_5_obs_pp": null,
+      "chg_5_obs_bps": null,
+      "kind": "price"
+    },
+    "us_10y_real_yield": {
+      "history_points": 21,
+      "latest_observation_date": "2026-12-21",
+      "prior_observation_date": "2026-12-18",
+      "chg_1d_pct": null,
+      "chg_5d_pct": null,
+      "chg_1_obs_pp": 0.03000000000000025,
+      "chg_1_obs_bps": 3.000000000000025,
+      "chg_5_obs_pp": 0.0900000000000003,
+      "chg_5_obs_bps": 9.00000000000003,
+      "kind": "yield"
+    },
+    "us_10y_nominal_yield": {
+      "history_points": 21,
+      "latest_observation_date": "2026-12-21",
+      "prior_observation_date": "2026-12-18",
+      "chg_1d_pct": null,
+      "chg_5d_pct": null,
+      "chg_1_obs_pp": 0.03999999999999915,
+      "chg_1_obs_bps": 3.9999999999999147,
+      "chg_5_obs_pp": 0.15999999999999925,
+      "chg_5_obs_bps": 15.999999999999925,
+      "kind": "yield"
+    },
+    "us_10y_breakeven_inflation": {
+      "history_points": 20,
+      "latest_observation_date": "2026-12-22",
+      "prior_observation_date": "2026-12-21",
+      "chg_1d_pct": null,
+      "chg_5d_pct": null,
+      "chg_1_obs_pp": 0.010000000000000231,
+      "chg_1_obs_bps": 1.000000000000023,
+      "chg_5_obs_pp": 0.0900000000000003,
+      "chg_5_obs_bps": 9.00000000000003,
+      "kind": "yield"
+    },
+    "usd_cny": {
+      "history_points": 31,
+      "latest_observation_date": "2026-12-23",
+      "prior_observation_date": "2026-12-22",
+      "chg_1d_pct": -0.010434056761270943,
+      "chg_5d_pct": 0.0402660542249519,
+      "chg_1_obs_pp": null,
+      "chg_1_obs_bps": null,
+      "chg_5_obs_pp": null,
+      "chg_5_obs_bps": null,
+      "kind": "price"
+    },
+    "dxy": {
+      "history_points": 23,
+      "latest_observation_date": "2026-12-23",
+      "prior_observation_date": "2026-12-22",
+      "chg_1d_pct": 0.031048595756693092,
+      "chg_5d_pct": -0.01128562023887939,
+      "chg_1_obs_pp": null,
+      "chg_1_obs_bps": null,
+      "chg_5_obs_pp": null,
+      "chg_5_obs_bps": null,
+      "kind": "price"
+    },
+    "etf_159934_close": {
+      "history_points": 24,
+      "latest_observation_date": "2026-12-23",
+      "prior_observation_date": "2026-12-22",
+      "chg_1d_pct": -0.10374789262093123,
+      "chg_5d_pct": -2.2833946467081025,
+      "chg_1_obs_pp": null,
+      "chg_1_obs_bps": null,
+      "chg_5_obs_pp": null,
+      "chg_5_obs_bps": null,
+      "kind": "price"
+    }
+  },
+  "news_ref": "data/news/2026-12-23.json",
+  "calendar_ref": "data/calendar/2026-12-23.json",
+  "news_collection_stats": {
+    "lookback_hours": 24,
+    "per_feed_cap": 80,
+    "feeds": [
+      {
+        "feed": "GN-Gold",
+        "search_topic": "gold_etf_central_banks",
+        "fetched": 80,
+        "possible_truncation": true,
+        "error": null
+      },
+      {
+        "feed": "GN-FedMacro",
+        "search_topic": "fed_macro_yields_dollar",
+        "fetched": 80,
+        "possible_truncation": true,
+        "error": null
+      },
+      {
+        "feed": "GN-NFP",
+        "search_topic": "us_nfp_employment",
+        "fetched": 14,
+        "possible_truncation": false,
+        "error": null
+      },
+      {
+        "feed": "GN-CPI-PPI",
+        "search_topic": "us_cpi_ppi",
+        "fetched": 35,
+        "possible_truncation": false,
+        "error": null
+      },
+      {
+        "feed": "GN-PCE-FOMC",
+        "search_topic": "us_pce_fomc",
+        "fetched": 41,
+        "possible_truncation": false,
+        "error": null
+      },
+      {
+        "feed": "GN-IranHormuz",
+        "search_topic": "iran_hormuz_red_sea",
+        "fetched": 80,
+        "possible_truncation": true,
+        "error": null
+      }
+    ],
+    "raw_count": 330,
+    "after_deterministic_dedupe": 317,
+    "duplicates_dropped": 13,
+    "possible_truncation_any": true,
+    "fetched_at_utc": "2026-12-23T06:00:04.593738+00:00"
+  },
+  "calendar_stats": {
+    "new_fetched": 26,
+    "merged_total": 232,
+    "upcoming_7d_count": 1,
+    "recent_14d_count": 3,
+    "errors": [
+      "BLS ICS: HTTP 403 Forbidden (https://www.bls.gov/schedule/news_release/bls.ics); BLS HTML: HTTP 403 (https://www.bls.gov/schedule/2026/11_sched_list.htm); BLS HTML: HTTP 403 (https://www.bls.gov/schedule/2026/12_sched_list.htm); BLS HTML: HTTP 403 (https://www.bls.gov/schedule/2027/01_sched_list.htm)",
+      "CME gold calendar: ReadTimeout: HTTPSConnectionPool(host='www.cmegroup.com', port=443): Read timed out. (read timeout=20)"
+    ],
+    "source_detail": {
+      "bls": "partial | BLS ICS: HTTP 403 Forbidden (https://www.bls.gov/schedule/news_release/bls.ics); BLS HTML: HTTP 403 (https://www.bls.gov/schedule/2026/11_sched_list.htm); BLS HTML: HTTP 403 (https://www.bls.gov/schedule/2026/12_sched_list.htm); BLS HTML: HTTP 403 (https://www.bls.gov/schedule/2027/01_sched_list.htm)",
+      "bea": "ok",
+      "fomc": "ok",
+      "market_structure": "partial | CME gold calendar: ReadTimeout: HTTPSConnectionPool(host='www.cmegroup.com', port=443): Read timed out. (read timeout=20)"
+    },
+    "core_sources_warning": "One or more calendar sources failed or partial; see errors / source_detail",
+    "note": "Official schedules only. actual/previous/consensus are null unless a future release-value parser is added. Future FOMC meetings use scheduled_date with time_status=unverified (no invented clock time). market_structure may be partial when CME/Treasury soft-fail while rules succeed."
+  },
+  "data_quality_notes": [],
+  "version": "0.9.0",
+  "analysis": null,
+  "explanations": null,
+  "events": null
+}
